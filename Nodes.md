@@ -21,7 +21,7 @@ Linux was already installed SSH.
 
 #
 
-# Nodes (1/2 via SSH)
+# Nodes via SSH
 ### Connect Node 1 via SSH
 Coming Soon
 
