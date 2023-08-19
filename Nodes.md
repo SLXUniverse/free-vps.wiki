@@ -21,15 +21,25 @@ If you using Windows, Linux and Android, please download [VNC Viewer](https://ww
 <details>
 <summary><b>Connect Node 1 (SSH only)</summary>
 
+# SSH
 - IP: node1-ssh.susgalaxy.online
 - Port: 19718 
+
+# Username and Password
+- Username: free
+- Password: free
 </details>
 
 <details>
 <summary><b>Connect Node 2 (SSH only)</summary>
 
+# SSH
 - IP: node2-ssh.susgalaxy.online
 - Port: 26245
+
+# Username and Password
+- Username: free
+- Password: free
 </details>
 
 <details>
