@@ -31,3 +31,8 @@ If you using Windows, Linux and Android, please download [VNC Viewer](https://ww
 - IP: node2-ssh.susgalaxy.online
 - Port: 26245
 </details>
+
+<details>
+<summary><b>Connect Node 3 (VNC & SSH only)</summary>
+Coming Soon
+</details>
